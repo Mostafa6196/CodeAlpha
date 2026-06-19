@@ -1,0 +1,6 @@
+@Job_Board_Platform_HostAddress = http://localhost:5186
+
+GET {{Job_Board_Platform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
